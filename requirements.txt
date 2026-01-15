@@ -1,36 +1,30 @@
-# Core
-python-dotenv
-ipykernel
-pandas
+# -------------------- Streamlit --------------------
+streamlit>=1.32.0
 
-# Streamlit UI
-streamlit
+# -------------------- LangChain (STABLE 0.1.x LINE) --------------------
+langchain==0.1.20
+langchain-core==0.1.53
+langchain-community==0.0.38
+langchain-text-splitters==0.0.2
 
-# LangChain Core
-langchain
-langchain-community
-langchain-text-splitters
-langchain-chroma
-langchain-groq
-langchain-huggingface
+# -------------------- Integrations --------------------
+langchain-groq==0.1.5
+langchain-huggingface==0.0.3
+langchain-chroma==0.1.0
 
-# LLM / Embeddings
-sentence-transformers
-openai
+# -------------------- Embeddings --------------------
+sentence-transformers>=2.6.0
 
-# Vector Databases
-chromadb
-faiss-cpu
-duckdb
+# -------------------- Vector Database --------------------
+chromadb==0.4.24
 
-# Document Loaders
-pypdf
-pymupdf
-python-docx
-unstructured
-lxml
-beautifulsoup4
+# -------------------- Document Loaders --------------------
+pypdf>=4.0.0
+python-docx>=1.1.0
+unstructured>=0.12.5
+lxml>=5.0.0
+beautifulsoup4>=4.12.0
 
-# Optional Data Sources
-arxiv
-wikipedia
+# -------------------- Utilities --------------------
+python-dotenv>=1.0.0
+pandas>=2.0.0
