@@ -1,6 +1,6 @@
 # 📄 Conversational RAG with Documents
 
-A **production-ready Conversational Retrieval-Augmented Generation (RAG) system** built using **Streamlit, LangChain, Groq LLMs, HuggingFace embeddings, and ChromaDB**.  
+A ** Conversational Retrieval-Augmented Generation (RAG) System With Chat History ** built using **Streamlit, LangChain, Groq LLMs, HuggingFace embeddings, and ChromaDB**.  
 This application enables users to upload documents, perform semantic search, and ask multi-turn questions while preserving conversation history for accurate, grounded answers.
 
 ---
